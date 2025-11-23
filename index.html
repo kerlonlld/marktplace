@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tela de login </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+   <div class="conteiner" id="conteiner">
+       <div class="form-conteiner sing-up" >
+           <form>
+              <h1> Criar a conta  </h1>
+               <div class="social-icons">
+                     <a href="#" class="icon"><i class="fa-brands fa-google"></i></a>
+                     <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+                     <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a> 
+                     <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>      
+              </div>
+                <span> ultiliza o seu email para o registro </span>
+                <input type="text" placeholder="Nome Completo" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Senha" required>
+                <button type="submit"> Criar Conta </button>
+        
+            </form>
+        </div> 
+        <div class="form-conteiner sing-in" >
+           <form>
+              <h1> logar na conta  </h1>
+               <div class="social-icons">
+                     <a href="#" class="icon"><i class="fa-brands fa-google"></i></a>
+                     <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+                     <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a> 
+                     <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>      
+              </div>
+                <span> ultiliza o seu email para logar na conta </span>
+                
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Senha" required>
+                <a href="#"> Esqueceu a senha ? </a>
+                <button type="submit"> logar Conta </button>
+        
+            </form>
+       </div>
+       <div class="toggle-conteiner">
+          <div class="toggle">
+            <div class="toggle-panel toggle-left">
+                <h1> bem vindo de volta </h1>
+                <p> insira seus dados pessoais para usar todos os recusos do site </p>
+                <button class="hidden" id="login"> login </button>
+            </div>
+            <div class="toggle-panel toggle-right">
+                <h1> Olá amigo! </h1>
+                <p> registra com seus dados pesssoais para usar os rucurso do site  </p>
+                <button class="hidden" id="registro">escreva-se </button>
+            </div>
+          </div>
+
+       </div>
+   </div>
+   <script src="script.js"></script>
+</body>
+</html>

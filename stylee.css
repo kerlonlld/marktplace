@@ -1,0 +1,490 @@
+
+
+/* ==========================================
+   Estilos Gerais - Reset e Configurações Base
+   ========================================== */
+
+/* Reset - Remove margens e paddings padrão e configura box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    /* Faz com que padding não aumente o tamanho total do elemento */
+    box-sizing: border-box;
+    /* Define a fonte padrão do site */
+    font-family: 'Arial', sans-serif;
+}
+
+/* Cor de fundo suave para o site inteiro */
+body {
+    background-color: #f5f5f5;
+}
+
+/* ==========================================
+   Cabeçalho - Estilo do Header
+   ========================================== */
+
+/* Container principal do cabeçalho */
+.main-header {
+    /* Fundo branco para contraste */
+    background-color: #fff;
+    /* Sombra suave para dar profundidade */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Parte superior do cabeçalho */
+.header-top {
+    /* Flexbox para alinhar itens horizontalmente */
+    display: flex;
+    /* Espaço entre os elementos */
+    justify-content: space-between;
+    /* Centraliza verticalmente */
+    align-items: center;
+    /* Espaçamento interno */
+    padding: 1rem 5%;
+    /* Cor de fundo azul */
+    background-color: #1e88e5;
+    color: white;
+}
+
+/* Estilo do logo */
+.logo h1 {
+    /* Tamanho da fonte do logo */
+    font-size: 1.8rem;
+    color: white;
+}
+
+.search-bar {
+    display: flex;
+    flex: 0 1 50%;
+    max-width: 600px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 0 1.5rem;
+    background-color: #ff9800;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    color: white;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #f57c00;
+}
+
+.user-actions {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.user-actions a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.user-actions a:hover {
+    color: #ff9800;
+}
+
+/* Categorias */
+.categories {
+    background-color: #fff;
+    padding: 1rem 5%;
+    border-bottom: 1px solid #eee;
+}
+
+.categories ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categories a {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.categories a:hover {
+    color: #1e88e5;
+}
+
+/* Container Principal */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* ==========================================
+   Produtos - Layout e Estilo dos Produtos
+   ========================================== */
+
+/* Título da seção de produtos */
+.featured-products h2 {
+    /* Espaço abaixo do título */
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+/* Grid de produtos - Layout responsivo */
+.product-grid {
+    /* Usa CSS Grid para layout */
+    display: grid;
+    /* Colunas automáticas com largura mínima de 250px */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    /* Espaço entre os cards */
+    gap: 2rem;
+}
+
+/* Card individual do produto */
+.product-card {
+    /* Fundo branco para destacar */
+    background: white;
+    /* Cantos arredondados */
+    border-radius: 8px;
+    /* Esconde conteúdo que ultrapassa os limites */
+    overflow: hidden;
+    /* Sombra suave */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    /* Animação suave ao passar o mouse */
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background-color: white;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-image img:hover {
+    transform: scale(1.05);
+}
+
+.discount-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ff5252;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 3px;
+    font-size: 0.9rem;
+}
+
+.product-wishlist {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product-info {
+    padding: 1rem;
+}
+
+.product-info h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.product-price {
+    margin-bottom: 0.5rem;
+}
+
+.original-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 0.9rem;
+    margin-right: 0.5rem;
+}
+
+.current-price {
+    color: #1e88e5;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.product-rating {
+    color: #ffc107;
+    margin-bottom: 1rem;
+}
+
+.product-rating span {
+    color: #666;
+    margin-left: 0.5rem;
+}
+
+.add-to-cart {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #1e88e5;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background-color: #1976d2;
+}
+
+/* Botão Comprar */
+.buy-now {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.8rem;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.buy-now:hover {
+  background-color: #f57c00;
+}
+
+/* Footer */
+.main-footer {
+    background-color: #1e88e5;
+    color: white;
+    padding: 3rem 5% 1rem;
+    margin-top: 3rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: #ff9800;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icons a:hover {
+    background-color: #ff9800;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ==========================================
+   Responsividade - Adaptação para Diferentes Telas
+   ========================================== */
+
+/* Tablets e telas médias (até 768px) */
+@media (max-width: 768px) {
+    /* Ajusta o cabeçalho para layout vertical */
+    .header-top {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    /* Barra de pesquisa ocupa largura total */
+    .search-bar {
+        width: 100%;
+    }
+
+    /* Categorias em múltiplas linhas */
+    .categories ul {
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    /* Grid de produtos com cards menores */
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+}
+
+/* Smartphones e telas pequenas (até 480px) */
+@media (max-width: 480px) {
+    /* Ações do usuário em coluna */
+    .user-actions {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+/* Mini Carrinho */
+#mini-cart {
+  animation: fadeInCart 0.2s;
+}
+@keyframes fadeInCart {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+#mini-cart-box {
+  max-height: 300px;
+  overflow-y: auto;
+}
+.mini-cart-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.mini-cart-item img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.mini-cart-item button {
+  margin-left: auto;
+  background: #ff5252;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+}
+.mini-cart-item button:hover {
+  background: #d32f2f;
+}
+
+/* Modal de Produto */
+#modal-produto {
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+#modal-produto-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.modal-produto-img img {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #f5f5f5;
+}
+.modal-produto-info {
+  flex: 1;
+  min-width: 220px;
+}
+.modal-produto-preco {
+  margin: 1rem 0;
+}
+.modal-produto-preco .original-price {
+  color: #999;
+  text-decoration: line-through;
+  margin-right: 0.5rem;
+}
+.modal-produto-preco .current-price {
+  color: #1e88e5;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+.modal-produto-preco .discount-tag {
+  background: #ff5252;
+  color: #fff;
+  padding: 0.2rem 0.5rem;
+  border-radius: 3px;
+  font-size: 0.9rem;
+}
+.modal-avaliacoes {
+  margin-top: 1rem;
+}
+.avaliacao {
+  background: #f5f5f5;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.97rem;
+}
+
+/* Avatar nas avaliações */
+.avatar-avaliacao {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 0.7rem;
+  vertical-align: middle;
+}
+.avaliacao strong {
+  vertical-align: middle;
+}

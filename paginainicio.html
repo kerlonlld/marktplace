@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Definindo o idioma da página como português do Brasil -->
+<html lang="pt-br">
+<head>
+    <!-- Define a codificação de caracteres como UTF-8 para suportar acentos -->
+    <meta charset="UTF-8">
+    <!-- Configuração para responsividade em dispositivos móveis -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace - Sua Loja Online</title>
+    <!-- Importa os ícones do Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Link para o arquivo de estilos CSS -->
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+    <!-- Cabeçalho principal do site -->
+    <header class="main-header">
+        <!-- Parte superior do cabeçalho com logo, busca e ações do usuário -->
+        <div class="header-top">
+            <!-- Logo do site -->
+            <div class="logo">
+                <h1>MarketPlace</h1>
+            </div>
+            <!-- Barra de pesquisa com botão -->
+            <div class="search-bar">
+                <input type="text" placeholder="O que você está procurando?">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <!-- Ícones de carrinho e conta do usuário -->
+            <div class="user-actions">
+                <a href="#" class="cart-icon"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                <a href="#" class="user-icon"><i class="fas fa-user"></i> Minha Conta</a>
+            </div>
+        </div>
+        <!-- Menu de navegação com categorias -->
+        <nav class="categories">
+            <!-- Lista de categorias com ícones -->
+            <ul class="filter">
+                <li><a href="#"><i  class="fas fa-mobile-alt"  onclick="paginaEletronicos('eletronicos')"></i> Eletrônicos</a></li>
+                <li><a href="#"><i class="fas fa-tshirt"  onclick="paginaModa('moda')"></i> Moda</a></li>
+                <li><a href="#"><i class="fas fa-home"  onclick="paginaCasa('casa')"></i> Casa</a></li>
+                <li><a href="#"><i class="fas fa-gamepad"  onclick="paginaGames('games')"></i> Games</a></li>
+                <li><a href="#"><i class="fas fa-laptop"  onclick="paginaInformatica('informatica')"></i> Informática</a></li>
+                <li><a href="#"><i class="fas fa-dumbbell" onclick="paginaEsportes('esportes')"></i> Esportes</a></li>
+            </ul>
+        </nav>
+    </header>''
+    <!-- Conteúdo principal da página -->
+    <main class="container">
+        <!-- Seção de produtos em destaque -->
+        <section class="featured-products">
+            <h2>Produtos em Destaque</h2>
+            <!-- Grid de produtos -->
+            <div class="product-grid"></div>
+        <div class="extra-products">
+            
+                </div>
+            </div>
+        </div>
+        </section>
+    </main>
+
+    <!-- Mini Carrinho -->
+    <div id="mini-cart" style="display:none;position:fixed;top:80px;right:20px;z-index:1000;background:#fff;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,0.2);width:320px;max-width:90vw;">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem;border-bottom:1px solid #eee;">
+        <strong>Seu Carrinho</strong>
+        <button id="mini-cart-close" style="background:none;border:none;font-size:1.5rem;cursor:pointer;">&times;</button>
+      </div>
+      <div id="mini-cart-box" style="padding:1rem;"></div>
+    </div>
+
+    <!-- Modal de Detalhes do Produto -->
+    <div id="modal-produto" style="display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.5);align-items:center;justify-content:center;z-index:2000;">
+      <div id="modal-produto-content" style="background:#fff;border-radius:10px;max-width:700px;width:95vw;max-height:90vh;overflow:auto;display:flex;gap:2rem;padding:2rem;"></div>
+    </div>
+
+        <script src="catalogo.js"></script>
+        <script>    
+        
+        </script>
+  </body>
+</html>
+
+</html>
